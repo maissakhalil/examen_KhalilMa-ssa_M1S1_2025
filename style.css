@@ -1,0 +1,72 @@
+body {
+margin: 0%;
+font-family: Arial, Helvetica, sans-serif ;
+color: #3A2F25;
+background-color: #FFF8F0
+
+
+    
+}
+
+.bar {
+
+display: flex;
+justify-content: space-between;
+padding: 14px; 
+border-bottom: 3px
+
+
+
+
+}
+.bar{
+    background-color: #F3C892;
+}
+
+.recettes {
+
+}
+
+.inspirations {
+    display: flex;
+    justify-content: space-between;
+}
+
+.titre {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px; 
+}
+
+.contact{
+    display: flex;
+    justify-content: space-between;
+    padding: 14px; 
+}
+
+.menu {
+
+    padding: 6px 10px;
+    background-color: #fff1df;
+}
+
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.accueil{
+text-decoration: none;
+color: #3a2f25;
+padding: 6px 10px;
+background-color: #fff1dd;
+border-radius: 8px
+
+}
+
+.image{
+    display: flex;
+     width: 350px;
+}
+   
+    
